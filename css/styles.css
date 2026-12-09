@@ -510,3 +510,14 @@ p { margin: 0 0 1em; }
 .feature-light { border-top: 2px solid var(--gold); padding-top: 20px; }
 .feature-light p:last-child { color: var(--ink-soft); margin: 0; }
 .feature-light h3 { font-size: 1.45rem; }
+
+/* ---------- Other Products page ---------- */
+.extras.three { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.extras.three .extra { padding: 28px 24px 24px; }
+.extras.three .extra svg { width: 52px; height: 52px; }
+.extra.soon { background: var(--tobacco); color: var(--cream); border-top-color: var(--gold); background-image: var(--speckle); }
+.extra.soon h3 { color: var(--gold-soft); margin-top: 16px; }
+.extra.soon p { color: #e3d6cb; }
+@media (max-width: 960px) { .extras.three { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .extras.three { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .nav { gap: 6px 16px; } .nav a { font-size: .82rem; } }

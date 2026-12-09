@@ -8,6 +8,7 @@ A plain static website: HTML, one CSS file, and images. There's no JavaScript, n
 |---|---|
 | `index.html` | Home page: how to order, brands overview, visit info |
 | `cigars.html` | Brands & sizes we *typically* carry (no prices, no live stock) |
+| `products.html` | Other products: humidors, Cuban coffee, cutters, lighters, matches, rum cake teaser |
 | `visit.html` | Address, hours, phone, FAQ |
 | `404.html` | Shown for any old/broken link (e.g. old shop pages). Uses `/`-rooted paths so it works at any URL depth on Pages, which means it looks unstyled if opened directly from disk. |
 | `css/styles.css` | All styling |
